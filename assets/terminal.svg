@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="196" viewBox="0 0 760 196">
+<style>text{font-family:"JetBrains Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:15px;white-space:pre}</style>
+<rect width="760" height="196" rx="12" fill="#0d0b0a"/><rect x=".5" y=".5" width="759" height="195" rx="12" fill="none" stroke="#2a2522"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f57"/>
+<circle cx="42" cy="20" r="6" fill="#febc2e"/>
+<circle cx="62" cy="20" r="6" fill="#28c840"/>
+<text x="380.0" y="25" fill="#6f685e" text-anchor="middle" style="font-size:12px">~/ruelapins — zsh</text>
+<clipPath id="c0"><rect x="0" y="47" width="42.06" height="26"><animate attributeName="width" dur="10.0s" repeatCount="indefinite" calcMode="discrete" values="42.1;42.1;51.1;60.1;69.2;78.2;87.2;96.2;105.3;114.3;123.3;132.4;141.4;150.4;159.4;168.5;177.5;186.5;195.6;204.6;213.6;222.7;231.7;240.7;249.7;258.8;267.8;276.8;285.9;294.9;303.9;313.0;322.0;331.0;340.0;349.1;358.1;367.1;376.2;385.2;394.2;403.3;412.3;421.3;430.3;439.4;448.4;457.4;466.5;475.5;484.5;493.6;502.6;511.6;520.6;529.7;538.7;547.7;556.8;556.8;0.0" keyTimes="0.0000;0.0500;0.0542;0.0584;0.0626;0.0668;0.0711;0.0753;0.0795;0.0837;0.0879;0.0921;0.0963;0.1005;0.1047;0.1089;0.1132;0.1174;0.1216;0.1258;0.1300;0.1342;0.1384;0.1426;0.1468;0.1511;0.1553;0.1595;0.1637;0.1679;0.1721;0.1763;0.1805;0.1847;0.1889;0.1932;0.1974;0.2016;0.2058;0.2100;0.2142;0.2184;0.2226;0.2268;0.2311;0.2353;0.2395;0.2437;0.2479;0.2521;0.2563;0.2605;0.2647;0.2689;0.2732;0.2774;0.2816;0.2858;0.2900;0.9500;1.0000"/></rect></clipPath>
+<g clip-path="url(#c0)"><text x="24" y="66"><tspan fill="#ff9646">$ </tspan><tspan fill="#f4ecde">python ascii_masterpiece.py starry_night.jpg --level high</tspan></text></g>
+<clipPath id="c1"><rect x="0" y="73" width="0" height="26"><animate attributeName="width" dur="10.0s" repeatCount="indefinite" calcMode="discrete" values="0.0;477.4;477.4;0.0" keyTimes="0.0000;0.3600;0.9500;1.0000"/></rect></clipPath>
+<g clip-path="url(#c1)"><text x="24" y="92"><tspan fill="#8b8478">› painting → 270 x 480 characters, 58-glyph ramp</tspan></text></g>
+<clipPath id="c2"><rect x="0" y="99" width="0" height="26"><animate attributeName="width" dur="10.0s" repeatCount="indefinite" calcMode="discrete" values="0.0;477.4;477.4;0.0" keyTimes="0.0000;0.4210;0.9500;1.0000"/></rect></clipPath>
+<g clip-path="url(#c2)"><text x="24" y="118"><tspan fill="#8b8478">› rendering 600 frames ████████████████████ 100%</tspan></text></g>
+<clipPath id="c3"><rect x="0" y="125" width="0" height="26"><animate attributeName="width" dur="10.0s" repeatCount="indefinite" calcMode="discrete" values="0.0;459.4;459.4;0.0" keyTimes="0.0000;0.4820;0.9500;1.0000"/></rect></clipPath>
+<g clip-path="url(#c3)"><text x="24" y="144"><tspan fill="#ff9646">✓ starry_night_high_4k.mp4  ·  ready for Reels</tspan></text></g>
+<text x="24" y="170" fill="#ff9646">$</text><rect x="42" y="158" width="9" height="15" fill="#ff9646"><animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/></rect>
+</svg>
